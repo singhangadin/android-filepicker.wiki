@@ -5,3 +5,10 @@ The [DialogProperties](https://github.com/Angads25/android-filepicker/blob/maste
 |Public constructors|
 |---|
 | `DialogProperties()` <br/>Creates a [DialogProperties](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/java/com/github/angads25/filepicker/model/DialogProperties.java) reference which is a wrapper for all Properties of Dialog. |
+
+|Public Variables|
+|---|---|
+|`selection_mode`|int:Selection Mode defines whether a single of multiple Files/Directories have to be selected.|
+|`selection_type`|int:Selection Type defines whether a File/Directory or both of these has to be selected.|
+|`root`|File:The Parent/Root Directory. List of Files are populated from here. Can be set to any readable directory.|
+|`extensions`|String[]:An Array of String containing extensions, Files with only that will be shown. Others will be ignored.|
