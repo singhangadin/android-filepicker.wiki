@@ -27,3 +27,5 @@ Initializes Dialog Properties to default values. ie.
 * Instantiates `root` with SDCard Location. ie. /sdcard.
 * Instantiates `error_dir` with SDCard Location. ie. /sdcard.
 * Initializes `extensions` with null.
+
+## Public Variables
