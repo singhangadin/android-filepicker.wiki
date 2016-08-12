@@ -15,4 +15,15 @@ The [DialogProperties](https://github.com/Angads25/android-filepicker/blob/maste
 |`extensions`|String[]: An Array of String containing extensions, Files with only that will be shown. Others will be ignored.|
 
 ## Public Constructors
-###**DialogProperties**
+###**DialogProperties** 
+
+DialogProperties() 
+
+Creates a [DialogProperties](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/java/com/github/angads25/filepicker/model/DialogProperties.java) reference which is a wrapper for all Properties of Dialog. 
+
+Initializes Dialog Properties to default values. ie.
+* Sets `selection_mode` to Single File/Directory Selection.
+* Sets `selection_type` to File.
+* Instantiates 'root' with SDCard Location. ie. /sdcard
+* Instantiates 'error_dir' with SDCard Location. ie. /sdcard
+* Initializes 'extensions' with null.
