@@ -3,11 +3,14 @@
 * ListView ViewHolder implementation.
 * Improved Dialog Style and Added Animations.
 
+
 ### Version 1.0.2
 * Crash fix for NullpointerException on empty selection.
 
+
 ### Version 1.0.1
 * Library Deployment Links.
+
 
 ### Version 1.0.0
 * File Picker Dialog.
