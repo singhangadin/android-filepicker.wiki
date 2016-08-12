@@ -29,3 +29,8 @@ Initializes Dialog Properties to default values. ie.
 * Initializes `extensions` with null.
 
 ## Public Variables
+###**selection_mode** 
+###**selection_type** 
+###**root** 
+###**error_dir** 
+###**extensions** 
