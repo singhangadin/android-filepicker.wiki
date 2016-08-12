@@ -13,3 +13,6 @@ The [DialogProperties](https://github.com/Angads25/android-filepicker/blob/maste
 |`root`|File: The Parent/Root Directory. List of Files are populated from here. Can be set to any readable directory.|
 |`error_dir`|File: The Directory is used when Root Directory is not readable or accessible. /sdcard is the default location.| 
 |`extensions`|String[]: An Array of String containing extensions, Files with only that will be shown. Others will be ignored.|
+
+## Public Constructors
+###**DialogProperties**
