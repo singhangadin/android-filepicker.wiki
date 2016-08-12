@@ -24,6 +24,6 @@ Creates a [DialogProperties](https://github.com/Angads25/android-filepicker/blob
 Initializes Dialog Properties to default values. ie.
 * Sets `selection_mode` to Single File/Directory Selection.
 * Sets `selection_type` to File.
-* Instantiates 'root' with SDCard Location. ie. /sdcard
-* Instantiates 'error_dir' with SDCard Location. ie. /sdcard
-* Initializes 'extensions' with null.
+* Instantiates `root` with SDCard Location. ie. /sdcard
+* Instantiates `error_dir` with SDCard Location. ie. /sdcard
+* Initializes `extensions` with null.
