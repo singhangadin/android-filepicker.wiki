@@ -37,12 +37,15 @@
 
     That's It. You are good to move further.
 
+###Note:
+* In case of no selection `onSelectedFilePaths` method returns an empty array.<br/><br/>
 
-## File Picker Preference
+
+##File Picker Preference
 
 1. Start by declaring [FilePickerPreference](https://github.com/angads25/android-filepicker/wiki/filepicker-preference) in your settings xml file as:
 
-```xml
+    ```xml
        <com.github.angads25.filepicker.view.FilePickerPreference
            xmlns:app="http://schemas.android.com/apk/res-auto"
            android:key="your_preference_key"
@@ -54,15 +57,7 @@
            app:selection_mode="multi_mode"
            app:selection_type="dir_select"
            app:extensions="txt:pdf:"/>
-```
-
-###Important
-* `defaultValue`, `error_dir`, `root_dir` must have valid directory/file paths.
-* `defaultValue` paths should end with ':'.
-* `defaultValue` can have multiple paths, there should be a ':' between two paths.
-* `extensions` must not have '.'.
-* `extensions` should end with ':' , also have ':' between two extensions.
-eg. /sdcard:/mnt: 
+    ```
 
 2. Implement [Preference.OnPreferenceChangeListener](https://developer.android.com/reference/android/preference/Preference.OnPreferenceChangeListener.html) to class requiring selected values and `Override` `onPreferenceChange(Preference, Object)` method. Check for preference key using [Preference](https://developer.android.com/reference/android/preference/Preference.html) reference.
 
@@ -91,6 +86,14 @@ eg. /sdcard:/mnt:
     ``` 
 
     That's It. You are good to move further.
+
+###Important:
+* `defaultValue`, `error_dir`, `root_dir` must have valid directory/file paths.
+* `defaultValue` paths should end with ':'.
+* `defaultValue` can have multiple paths, there should be a ':' between two paths.
+* `extensions` must not have '.'.
+* `extensions` should end with ':' , also have ':' between two extensions.
+eg. /sdcard:/mnt: 
 
 ###Note:
 [FilePickerPreference](https://github.com/angads25/android-filepicker/wiki/filepicker-preference) stores selected directories/files as a `String`. It delimits multiple files/directories using ':' `char`. 
