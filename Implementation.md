@@ -6,21 +6,13 @@
         DialogProperties properties=new DialogProperties();
     ```
 
-    Now 'DialogProperties' has certain parameters. 
-
-|Parameter|Type|Function|
-|---|---|---|
-|`selection_mode`|int|Selection Mode defines whether a single of multiple Files/Directories have to be selected.|
-|`selection_type`|int|Selection Type defines whether a File/Directory or both of these has to be selected.|
-|`root`|File|The Parent/Root Directory. List of Files are populated from here. Can be set to any readable directory.|
-|`extensions`|String[]|An Array of String containing extensions, Files with only that will be shown. Others will be ignored.|
-
 2. Assign values to each Dialog Property using `DialogConfig` class.
     
     ```java
         properties.selection_mode=DialogConfigs.SINGLE_MODE;
         properties.selection_type=DialogConfigs.FILE_SELECT;
         properties.root=new File(DialogConfigs.DEFAULT_DIR);
+        properties.error_dir=new File(DialogConfigs.DEFAULT_DIR);
         properties.extensions=null;
     ```
     ### Read more about `DialogConfigs` and other options from [here](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/java/com/github/angads25/filepicker/model/DialogConfigs.java).
