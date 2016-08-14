@@ -12,6 +12,7 @@
 |int|`FILE_AND_DIR_SELECT` <br/>It specifies that from list of Files/Directories both can be selected.|
 |String|`DEFAULT_DIR` <br/>It is the default mount point of the SDCARD. It is the default mount point.|
 
+## Public Variables
 ###**SINGLE_MODE** 
 It specifies that a single File/Directory has to be selected from the list of Files/Directories. It is the default Selection Mode.<br/><br/>
 
