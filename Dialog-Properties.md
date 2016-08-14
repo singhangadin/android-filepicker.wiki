@@ -9,11 +9,11 @@ The [DialogProperties](https://github.com/Angads25/android-filepicker/blob/maste
 
 |Public Variables||
 |---|---|
-|`selection_mode`|int: Selection Mode defines whether a single of multiple Files/Directories have to be selected.|
-|`selection_type`|int: Selection Type defines whether a File/Directory or both of these has to be selected.|
-|`root`|File: The Parent/Root Directory. List of Files are populated from here. Can be set to any readable directory.|
-|`error_dir`|File: The Directory is used when Root Directory is not readable or accessible. /sdcard is the default location.| 
-|`extensions`|String[]: An Array of String containing extensions, Files with only that will be shown. Others will be ignored.|
+|[selection_mode](https://github.com/angads25/android-filepicker/wiki/dialog-properties#selection_mode)|int: Selection Mode defines whether a single of multiple Files/Directories have to be selected.|
+|[selection_type](https://github.com/angads25/android-filepicker/wiki/dialog-properties#selection_type)|int: Selection Type defines whether a File/Directory or both of these has to be selected.|
+|[root](https://github.com/angads25/android-filepicker/wiki/dialog-properties#root)|File: The Parent/Root Directory. List of Files are populated from here. Can be set to any readable directory.|
+|[error_dir](https://github.com/angads25/android-filepicker/wiki/dialog-properties#error_dir)|File: The Directory is used when Root Directory is not readable or accessible. /sdcard is the default location.| 
+|[extensions](https://github.com/angads25/android-filepicker/wiki/dialog-properties#extensions)|String[]: An Array of String containing extensions, Files with only that will be shown. Others will be ignored.|
 
 ## Public Constructors
 ###**DialogProperties** 
