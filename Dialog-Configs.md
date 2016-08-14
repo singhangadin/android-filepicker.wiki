@@ -1,4 +1,4 @@
-[DialogConfigs](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/java/com/github/angads25/filepicker/model/DialogConfigs.java) is the helper class for setting properties of Dialog.
+[DialogConfigs](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/java/com/github/angads25/filepicker/model/DialogConfigs.java) is the helper class that keeps Default/Supported Configurations of Dialog.
 
 ## Summary
 
