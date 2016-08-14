@@ -15,30 +15,42 @@
 ## Public Variables
 ###**SINGLE_MODE** 
 int SINGLE_MODE 
+
 It specifies that a single File/Directory has to be selected from the list of Files/Directories. It is the default Selection Mode. 
+
 Constant Value: 0 <br/><br/>
 
 ###**MULTI_MODE** 
 int MULTI_MODE 
+
 It specifies that multiple Files/Directories has to be selected from the list of Files/Directories. 
+
 Constant Value: 1 <br/><br/>
 
 ###**FILE_SELECT** 
 int FILE_SELECT 
+
 It specifies that from list of Files/Directories a File has to be selected. It is the default Selection Type. 
+
 Constant Value: 0 <br/><br/>
 
 ###**DIR_SELECT** 
 int DIR_SELECT 
+
 It specifies that from list of Files/Directories a Directory has to be selected. 
+
 Constant Value: 1 <br/><br/>
 
 ###**FILE_AND_DIR_SELECT** 
 int FILE_AND_DIR_SELECT 
+
 It specifies that from list of Files/Directories both can be selected. 
+
 Constant Value: 2 <br/><br/>
 
 ###**DEFAULT_DIR** 
 String DEFAULT_DIR 
+
 It is the default mount point of the SDCARD. It is the default mount point. 
+
 Constant Value: "/sdcard"
