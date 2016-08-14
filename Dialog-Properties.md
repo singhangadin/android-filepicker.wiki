@@ -5,7 +5,7 @@ The [DialogProperties](https://github.com/Angads25/android-filepicker/blob/maste
 
 |Public constructors|
 |---|
-| `DialogProperties()` <br/>Creates a [DialogProperties](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/java/com/github/angads25/filepicker/model/DialogProperties.java) reference which is a wrapper for all Properties of Dialog. |
+| [DialogProperties()](https://github.com/angads25/android-filepicker/wiki/dialog-properties#dialogproperties) <br/>Creates a [DialogProperties](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/java/com/github/angads25/filepicker/model/DialogProperties.java) reference which is a wrapper for all Properties of Dialog. |
 
 |Public Variables||
 |---|---|
