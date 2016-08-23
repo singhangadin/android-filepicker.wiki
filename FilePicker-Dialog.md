@@ -9,8 +9,8 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 
 |Public constructors|
 |---|
-| [FilePickerDialog(Context context)](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#filepickerdialog) <br/>Creates dialog window with default DialogProperties. |
-| [FilePickerDialog(Context context, DialogProperties properties)](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#filepickerdialog-1) <br/>Creates a dialog window with custom DialogProperties. |
+| [FilePickerDialog](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#filepickerdialog)([Context](https://developer.android.com/reference/android/content/Context.html) context) <br/>Creates dialog window with default DialogProperties. |
+| [FilePickerDialog](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#filepickerdialog-1)([Context](https://developer.android.com/reference/android/content/Context.html) context, [DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties)properties) <br/>Creates a dialog window with custom DialogProperties. |
 
 |Public Methods||
 |---|---|
