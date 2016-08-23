@@ -5,7 +5,7 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 
 |Constants||
 |---|---|
-|static final int|[EXTERNAL_READ_PERMISSION_GRANT](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#external_read_permission_grant) <br/>It specifies that a single File/Directory has to be selected from the list of Files/Directories. It is the default Selection Mode.|
+|static final int|[EXTERNAL_READ_PERMISSION_GRANT](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#external_read_permission_grant) <br/>Use this constant as requestCode for granting external read permission.|
 
 |Public constructors|
 |---|
@@ -17,6 +17,10 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 |[DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties)|[getProperties]()()<br/>Retrieve the Properties this Dialog is using.|
 |void|[setProperties]()([DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties)<br/>Set properties dialog would be using.|
 |void|[setDialogSelectionListener]()([DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/DialogSelectionListener) callbacks)<br/>Set a listener to be invoked when SELECT button is pressed.|
+
+## Constants
+###**EXTERNAL_READ_PERMISSION_GRANT** 
+Use this constant as requestCode for granting external read permission.
 
 ## Public Constructors
 ###**FilePickerDialog** 
@@ -31,7 +35,7 @@ The supplied `context` is used to obtain the window manager, populate dialog lis
 |context|Context: the context in which the dialog should run|
 
 ###**FilePickerDialog** 
-FilePickerDialog(Context context, DialogProperties properties)
+FilePickerDialog([Context](https://developer.android.com/reference/android/content/Context.html) context, [DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties)
 
 Creates a dialog window with custom DialogProperties.
 
