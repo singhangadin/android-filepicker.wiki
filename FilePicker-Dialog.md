@@ -1,4 +1,4 @@
-public class [FilePicker Dialog](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/java/com/github/angads25/filepicker/view/FilePickerDialog.java)<br/>
+public class [FilePickerDialog](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/java/com/github/angads25/filepicker/view/FilePickerDialog.java)<br/>
 extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html) implements [AdapterView.OnItemClickListener](https://developer.android.com/reference/android/widget/AdapterView.OnItemClickListener.html)
 
 [FilePickerDialog](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/java/com/github/angads25/filepicker/view/FilePickerDialog.java) shows list of files and directories in the device storage, based on properties they can be selected.
@@ -20,6 +20,26 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 
 ## Public Constructors
 ###**FilePickerDialog** 
+FilePickerDialog(Context context)
 
+Creates dialog window with default DialogProperties.
+
+The supplied `context` is used to obtain the window manager, populate dialog list and checking permissions.
+
+|Parameters||
+|---|---|
+|context|Context: the context in which the dialog should run|
 
 ###**FilePickerDialog** 
+FilePickerDialog(Context context, DialogProperties properties)
+
+Creates a dialog window with custom DialogProperties.
+
+The supplied `context` is used to obtain the window manager, populate dialog list and checking permissions.
+
+The supplied `properties` is used to define selection modes, types and directories.
+
+|Parameters||
+|---|---|
+|`context`|`Context`: the context in which the dialog should run|
+|`properties`|`DialogProperties`: the properties dialog would be using|
