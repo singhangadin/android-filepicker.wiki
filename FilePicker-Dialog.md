@@ -6,3 +6,14 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 |Constants||
 |---|---|
 |static final int|[EXTERNAL_READ_PERMISSION_GRANT](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#external_read_permission_grant) <br/>It specifies that a single File/Directory has to be selected from the list of Files/Directories. It is the default Selection Mode.|
+
+|Public constructors|
+|---|
+| [FilePickerDialog(Context context)]() <br/>Creates dialog window with default DialogProperties. |
+| [FilePickerDialog(Context context, DialogProperties properties)]() <br/>Creates a dialog window with custom DialogProperties. |
+
+|Public Methods||
+|---|---|
+|[DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties)|[getProperties]()()<br/>Retrieve the Properties this Dialog is using.|
+|void|[setProperties]()([DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties)<br/>Set properties dialog would be using.|
+|void|[setDialogSelectionListener]()([DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) callbacks)<br/>Set properties dialog would be using.|
