@@ -9,11 +9,17 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 
 |Public constructors|
 |---|
-| [FilePickerDialog(Context context)]() <br/>Creates dialog window with default DialogProperties. |
-| [FilePickerDialog(Context context, DialogProperties properties)]() <br/>Creates a dialog window with custom DialogProperties. |
+| [FilePickerDialog(Context context)](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#filepickerdialog) <br/>Creates dialog window with default DialogProperties. |
+| [FilePickerDialog(Context context, DialogProperties properties)](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#filepickerdialog-1) <br/>Creates a dialog window with custom DialogProperties. |
 
 |Public Methods||
 |---|---|
 |[DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties)|[getProperties]()()<br/>Retrieve the Properties this Dialog is using.|
 |void|[setProperties]()([DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties)<br/>Set properties dialog would be using.|
-|void|[setDialogSelectionListener]()([DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) callbacks)<br/>Set properties dialog would be using.|
+|void|[setDialogSelectionListener]()([DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/DialogSelectionListener) callbacks)<br/>Set a listener to be invoked when SELECT button is pressed.|
+
+## Public Constructors
+###**FilePickerDialog** 
+
+
+###**FilePickerDialog** 
