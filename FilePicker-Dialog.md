@@ -12,11 +12,16 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 | [FilePickerDialog](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#filepickerdialog)([Context](https://developer.android.com/reference/android/content/Context.html) context) <br/>Creates dialog window with default DialogProperties. |
 | [FilePickerDialog](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#filepickerdialog-1)([Context](https://developer.android.com/reference/android/content/Context.html) context, [DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties)properties) <br/>Creates a dialog window with custom DialogProperties. |
 
+|Inherited Methods||
+|---|---|
+|void|[show](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#show)()<br/>Start the dialog and display it on screen.|
+|void|[dismiss](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#dismiss)()<br/>Dismiss this dialog, removing it from the screen..|
+
 |Public Methods||
 |---|---|
-|[DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties)|[getProperties]()()<br/>Retrieve the Properties this Dialog is using.|
-|void|[setProperties]()([DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties)<br/>Set properties dialog would be using.|
-|void|[setDialogSelectionListener]()([DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/DialogSelectionListener) callbacks)<br/>Set a listener to be invoked when SELECT button is pressed.|
+|[DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties)|[getProperties](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#getProperties)()<br/>Retrieve the Properties this Dialog is using.|
+|void|[setProperties](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#setProperties)([DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties)<br/>Set properties dialog would be using.|
+|void|[setDialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#setDialogSelectionListener)([DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/DialogSelectionListener) callbacks)<br/>Set a listener to be invoked when SELECT button is pressed.|
 
 ## Constants
 ###**EXTERNAL_READ_PERMISSION_GRANT** 
@@ -47,3 +52,34 @@ The supplied `properties` is used to define selection modes, types and directori
 |---|---|
 |`context`|`Context`: the context in which the dialog should run|
 |`properties`|`DialogProperties`: the properties dialog would be using|
+
+## Inherited Methods
+###**show**
+
+void show ()
+
+Start the dialog and display it on screen. The window is placed in the application layer and opaque. Note that you should not override this method to do initialization when the dialog is shown, instead implement that in [onStart()](https://developer.android.com/reference/android/app/Dialog.html#onStart()).
+
+###**dismiss** 
+
+void dismiss ()
+
+Dismiss this dialog, removing it from the screen. This method can be invoked safely from any thread. Note that you should not override this method to do cleanup when the dialog is dismissed, instead implement that in [onStop()](https://developer.android.com/reference/android/app/Dialog.html#onStop()).
+
+## Public Methods
+###**getProperties** 
+[DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) getProperties()
+
+Retrieve the Properties this Dialog is using.
+
+###**setProperties** 
+
+void setProperties([DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties)
+
+Set properties dialog would be using.
+
+###**setDialogSelectionListener** 
+
+void setDialogSelectionListener([DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/DialogSelectionListener) callbacks)
+
+Set a listener to be invoked when SELECT button is pressed.
