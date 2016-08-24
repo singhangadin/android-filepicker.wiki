@@ -3,6 +3,9 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 
 [FilePickerDialog](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/java/com/github/angads25/filepicker/view/FilePickerDialog.java) shows list of files and directories in the device storage, based on properties they can be selected.
 
+## Summary
+
+
 |Constants||
 |---|---|
 |static final int|[EXTERNAL_READ_PERMISSION_GRANT](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#external_read_permission_grant) <br/>Use this constant as requestCode for granting external read permission.|
@@ -72,14 +75,26 @@ Dismiss this dialog, removing it from the screen. This method can be invoked saf
 
 Retrieve the Properties this Dialog is using.
 
+|Returns||
+|---|---|
+|[DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties)|properties dialog is using.|
+
 ###**setProperties** 
 
 void setProperties([DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties)
 
 Set properties dialog would be using.
 
+|Parameters||
+|---|---|
+|`properties`|[DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties): properties dialog will be using.|
+
 ###**setDialogSelectionListener** 
 
 void setDialogSelectionListener([DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/DialogSelectionListener) callbacks)
 
 Set a listener to be invoked when SELECT button is pressed.
+
+|Parameters||
+|---|---|
+|`callbacks`|[DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/DialogSelectionListener): listener to be invoked when SELECT button is pressed.|
