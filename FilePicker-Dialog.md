@@ -29,6 +29,7 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 ## Constants
 ###**EXTERNAL_READ_PERMISSION_GRANT** 
 Use this constant as requestCode for granting external read permission.
+Constant Value: 112 
 
 ## Public Constructors
 ###**FilePickerDialog** 
