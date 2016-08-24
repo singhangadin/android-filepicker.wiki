@@ -28,7 +28,7 @@ The supplied `context` is used to obtain the window manager, populate dialog lis
 |`context`|[Context](https://developer.android.com/reference/android/content/Context.html): The Context in which to store Preference values.|
 
 ###**FilePickerPreference** 
-FilePickerPreference([Context](https://developer.android.com/reference/android/content/Context.html) context, [AttributeSet](https://developer.android.com/reference/android/util/AttributeSet.html)attrs)
+FilePickerPreference([Context](https://developer.android.com/reference/android/content/Context.html) context, [AttributeSet](https://developer.android.com/reference/android/util/AttributeSet.html) attrs)
 
 Constructor that is called when inflating a Preference from XML. This is called when a Preference is being constructed from an XML file, supplying attributes that were specified in the XML file. This version uses a default style of 0, so the only attribute values applied are those in the Context's Theme and the given [AttributeSet](https://developer.android.com/reference/android/util/AttributeSet.html).
 
