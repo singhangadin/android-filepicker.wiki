@@ -21,7 +21,7 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 |---|---|
 |[DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties)|[getProperties](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#getproperties)()<br/>Retrieve the Properties this Dialog is using.|
 |void|[setProperties](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#setproperties)([DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties)<br/>Set properties dialog would be using.|
-|void|[setDialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#setdialogselectionListener)([DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/DialogSelectionListener) callbacks)<br/>Set a listener to be invoked when SELECT button is pressed.|
+|void|[setDialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#setdialogselectionlistener)([DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/DialogSelectionListener) callbacks)<br/>Set a listener to be invoked when SELECT button is pressed.|
 
 ## Constants
 ###**EXTERNAL_READ_PERMISSION_GRANT** 
