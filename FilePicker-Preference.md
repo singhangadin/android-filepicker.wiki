@@ -6,14 +6,14 @@ extends [Preference](https://developer.android.com/reference/android/preference/
 
 |Public constructors|
 |---|
-| [FilePickerPreference](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#filepickerpreference)([Context](https://developer.android.com/reference/android/content/Context.html) context) <br/>Constructor to create a Preference.|
-| [FilePickerPreference](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#filepickerpreference-1)([Context](https://developer.android.com/reference/android/content/Context.html) context, [AttributeSet](https://developer.android.com/reference/android/util/AttributeSet.html) attrs) <br/>Constructor that is called when inflating a Preference from XML.|
-| [FilePickerPreference](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#filepickerpreference-2)([Context](https://developer.android.com/reference/android/content/Context.html) context, [AttributeSet](https://developer.android.com/reference/android/util/AttributeSet.html) attrs, int defStyleAttr) <br/>Perform inflation from XML and apply a class-specific base style.|
+| [FilePickerPreference](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Preference#filepickerpreference)([Context](https://developer.android.com/reference/android/content/Context.html) context) <br/>Constructor to create a Preference.|
+| [FilePickerPreference](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Preference#filepickerpreference-1)([Context](https://developer.android.com/reference/android/content/Context.html) context, [AttributeSet](https://developer.android.com/reference/android/util/AttributeSet.html) attrs) <br/>Constructor that is called when inflating a Preference from XML.|
+| [FilePickerPreference](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Preference#filepickerpreference-2)([Context](https://developer.android.com/reference/android/content/Context.html) context, [AttributeSet](https://developer.android.com/reference/android/util/AttributeSet.html) attrs, int defStyleAttr) <br/>Perform inflation from XML and apply a class-specific base style.|
 
 |Public Methods||
 |---|---|
-|[DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties)|[getProperties](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#getproperties)()<br/>Retrieve the Properties this Dialog is using.|
-|void|[setProperties](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#setproperties)([DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties)<br/>Set properties dialog would be using.|
+|[DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties)|[getProperties](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Preference#getproperties)()<br/>Retrieve the Properties this Dialog is using.|
+|void|[setProperties](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Preference#setproperties)([DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties)<br/>Set properties dialog would be using.|
 
 ## Public Constructors
 ###**FilePickerPreference** 
