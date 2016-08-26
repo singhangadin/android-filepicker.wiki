@@ -10,4 +10,5 @@ Android Library to select files/directories from Device Storage.
 * [DialogConfigs](https://github.com/angads25/android-filepicker/wiki/dialog-configs) 
 * [FilePickerDialog](https://github.com/angads25/android-filepicker/wiki/filepicker-dialog) 
 * [FilePickerPreference](https://github.com/angads25/android-filepicker/wiki/filepicker-preference) 
+* [DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/DialogSelectionListener)
 * [Animations and Styling](https://github.com/angads25/android-filepicker/wiki/styleandanims) 
