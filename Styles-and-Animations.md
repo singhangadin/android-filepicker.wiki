@@ -1,6 +1,10 @@
 ## Styles
 ### Colors
 
+### Icons
+
+### Texts
+
 ## Animations
 Version 1.0.3 added two animations of list items.
 
