@@ -24,7 +24,7 @@ FilePickerDialog has two [strings](https://github.com/Angads25/android-filepicke
 
 `<string name="cancel_button_label">Cancel</string>` Label for Negative action in dialog.
 
-Having same named string resources in app's strings.xml file will override the default one and new ones will be used.
+####Having same named string resources in app's strings.xml file will override the default one and new ones will be used.
 
 Eg.
 
