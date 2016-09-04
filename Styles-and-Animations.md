@@ -41,4 +41,4 @@ Version 1.0.3 added two animations for the list items.
 
 You can simply replace any of these animations by creating an xml file in res/anim directory of application having same name ie. either marked_item_animation.xml or unmarked_item_animation.xml.
 
-The Android Studio will override default animations with your animations.
+####The Android Studio will override default animations with your animations.
