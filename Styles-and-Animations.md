@@ -33,7 +33,7 @@ Eg.
 `<string name="cancel_button_label">Cancel</string>` will show CANCEL label in dialog.
 
 ## Animations
-Version 1.0.3 added two animations of list items.
+Version 1.0.3 added two animations for the list items.
 
 1. [marked_item_animation.xml](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/res/anim/marked_item_animation.xml): Animation for list items that are marked (List item translates from Left to Right).
 
