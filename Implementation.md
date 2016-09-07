@@ -37,9 +37,32 @@
 
     That's It. You are good to move further.
 
-###Note:
+### Note:
 * In case of no selection `onSelectedFilePaths` method returns an empty array.<br/><br/>
 
+### IMPORTANT:
+Marshmallow and further requests for the permission on runtime. You should override `onRequestPermissionsResult` of Activity/AppCompatActivity class and show the dialog only if permissions have been granted.
+    
+```java
+        //Add this method to show Dialog when the required permission has been granted to the app.
+        @Override
+        public void onRequestPermissionsResult(int requestCode,@NonNull String permissions[],@NonNull int[] grantResults) {
+            switch (requestCode) {
+                case FilePickerDialog.EXTERNAL_READ_PERMISSION_GRANT: {
+                    if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
+                        if(dialog!=null)
+                        {   //Show dialog if the read permission has been granted.
+                            dialog.show();
+                        }
+                    }
+                    else {
+                        //Permission has not been granted. Notify the user.
+                        Toast.makeText(MainActivity.this,"Permission is Required for getting list of files",Toast.LENGTH_SHORT).show();
+                    }
+                }
+            }
+        }
+```
 
 ##File Picker Preference
 
