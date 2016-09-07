@@ -1,4 +1,9 @@
 ### Version 1.0.3
+* Color theme fixes.
+* Updated Screenshots.
+* Performance Improvement (Overdraw, GPU rendering).
+
+### Version 1.0.3
 * File Picker Preference.
 * ListView ViewHolder implementation.
 * Improved Dialog Style and Added Animations.
