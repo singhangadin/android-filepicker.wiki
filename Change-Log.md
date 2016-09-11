@@ -1,4 +1,7 @@
-### Version 1.0.3
+### Version 1.0.5
+* Added setTitle option in FilePickerDialog.
+
+### Version 1.0.4
 * Color theme fixes.
 * Updated Screenshots.
 * Performance Improvement (Overdraw, GPU rendering).
