@@ -19,7 +19,7 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 |---|---|
 |void|[show](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#show)()<br/>Start the dialog and display it on screen.|
 |void|[dismiss](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#dismiss)()<br/>Dismiss this dialog, removing it from the screen..|
-|void|[setTitle](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#setTitle)([CharSequence](https://developer.android.com/reference/java/lang/CharSequence.html) title)<br/>Set the title text for this dialog's window.|
+|void|[setTitle](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#settitle)([CharSequence](https://developer.android.com/reference/java/lang/CharSequence.html) title)<br/>Set the title text for this dialog's window.|
 
 |Public Methods||
 |---|---|
