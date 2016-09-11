@@ -19,6 +19,7 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 |---|---|
 |void|[show](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#show)()<br/>Start the dialog and display it on screen.|
 |void|[dismiss](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#dismiss)()<br/>Dismiss this dialog, removing it from the screen..|
+|void|[setTitle](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#setTitle)([CharSequence](https://developer.android.com/reference/java/lang/CharSequence.html) title)<br/>Set the title text for this dialog's window.|
 
 |Public Methods||
 |---|---|
@@ -70,6 +71,15 @@ Start the dialog and display it on screen. The window is placed in the applicati
 void dismiss ()
 
 Dismiss this dialog, removing it from the screen. This method can be invoked safely from any thread. Note that you should not override this method to do cleanup when the dialog is dismissed, instead implement that in [onStop()](https://developer.android.com/reference/android/app/Dialog.html#onStop()).
+
+###**setTitle** 
+
+void setTitle([CharSequence](https://developer.android.com/reference/java/lang/CharSequence.html) title)
+Set the title text for this dialog's window.
+
+|Parameters||
+|---|---|
+|`titleStr`|CharSequence: The new text to display in the title.|
 
 ## Public Methods
 ###**getProperties** 
