@@ -1,7 +1,7 @@
 public class [FilePickerDialog](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/java/com/github/angads25/filepicker/view/FilePickerDialog.java)<br/>
 extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html) implements [AdapterView.OnItemClickListener](https://developer.android.com/reference/android/widget/AdapterView.OnItemClickListener.html)
 
-[FilePickerDialog](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/java/com/github/angads25/filepicker/view/FilePickerDialog.java) shows list of files and directories in the device storage, based on properties they can be selected.
+[FilePickerDialog](https://github.com/Angads25/android-filepicker/blob/master/filepicker/src/main/java/com/github/angads25/filepicker/view/FilePickerDialog.java) shows the list of files and directories in the device storage, based on properties they can be selected.
 
 ## Summary
 
@@ -74,7 +74,7 @@ Dismiss this dialog, removing it from the screen. This method can be invoked saf
 
 ###**setTitle** 
 
-void setTitle([CharSequence](https://developer.android.com/reference/java/lang/CharSequence.html) title)
+void setTitle([CharSequence](https://developer.android.com/reference/java/lang/CharSequence.html) titleStr)
 Set the title text for this dialog's window.
 
 |Parameters||
