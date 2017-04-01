@@ -13,6 +13,7 @@
         properties.selection_type=DialogConfigs.FILE_SELECT;
         properties.root=new File(DialogConfigs.DEFAULT_DIR);
         properties.error_dir=new File(DialogConfigs.DEFAULT_DIR);
+        properties.offset = new File(DialogConfigs.DEFAULT_DIR);
         properties.extensions=null;
     ```
     
@@ -20,6 +21,7 @@
 
     ```java
         FilePickerDialog dialog = new FilePickerDialog(MainActivity.this,properties);
+        dialog.setTitle("Select a File");
     ```
     
 4.  Next, Attach `DialogSelectionListener` to [FilePickerDialog](https://github.com/angads25/android-filepicker/wiki/filepicker-dialog) as below,
@@ -27,7 +29,7 @@
         dialog.setDialogSelectionListener(new DialogSelectionListener() {
             @Override
             public void onSelectedFilePaths(String[] files) {
-                //files is the array of the paths of files selected by the Application User.
+                //files is an array of the paths of files selected by the Application User.
             }
         });
     ```
@@ -38,13 +40,13 @@
     That's It. You are good to move further.
 
 ### Note:
-* In case of no selection `onSelectedFilePaths` method returns an empty array.<br/><br/>
+* In case no file/directory is selected `onSelectedFilePaths` method returns an empty array.<br/><br/>
 
 ### IMPORTANT:
 Marshmallow and further requests for the permission on runtime. You should override `onRequestPermissionsResult` of Activity/AppCompatActivity class and show the dialog only if permissions have been granted.
     
 ```java
-        //Add this method to show Dialog when the required permission has been granted to the app.
+        //Add this method to show Dialog, only when the required permissions have been granted to the app.
         @Override
         public void onRequestPermissionsResult(int requestCode,@NonNull String permissions[],@NonNull int[] grantResults) {
             switch (requestCode) {
@@ -75,6 +77,7 @@ Marshmallow and further requests for the permission on runtime. You should overr
            android:title="Pick a Directory"
            android:summary="Just a Summary"
            android:defaultValue="/sdcard:/mnt"
+           app:offset_dir="/mnt/sdcard/android"
            app:error_dir="/mnt"
            app:root_dir="/sdcard"
            app:selection_mode="multi_mode"
@@ -111,7 +114,7 @@ Marshmallow and further requests for the permission on runtime. You should overr
     That's It. You are good to move further.
 
 ###Important:
-* `defaultValue`, `error_dir`, `root_dir` must have valid directory/file paths.
+* `defaultValue`, `error_dir`, `root_dir` and `offset_dir` must have valid directory/file paths.
 * `defaultValue` paths should end with ':'.
 * `defaultValue` can have multiple paths, there should be a ':' between two paths.
 * `extensions` must not have '.'.
