@@ -17,7 +17,7 @@ The [DialogProperties](https://github.com/Angads25/android-filepicker/blob/maste
 |[extensions](https://github.com/angads25/android-filepicker/wiki/dialog-properties#extensions)|String[]: An Array of String containing extensions, Files with only that will be shown. Others will be ignored.|
 
 ## Public Constructors
-###**DialogProperties** 
+### **DialogProperties** 
 
 DialogProperties() 
 
@@ -31,39 +31,39 @@ Initializes Dialog Properties to default values. ie.
 * Initializes `extensions` with null.
 
 ## Public Variables
-###**selection_mode** 
+### **selection_mode** 
 Selection Mode defines whether a single of multiple Files/Directories has to be selected.
 
 SINGLE_MODE and MULTI_MODE are the two selection modes, See [DialogConfigs](https://github.com/angads25/android-filepicker/wiki/dialog-configs) for more info. 
 Is set to SINGLE_MODE as default value by constructor.<br/><br/>
 
-###**selection_type** 
+### **selection_type** 
 Selection Type defines that whether a File/Directory or both of these has to be selected.
 
 FILE_SELECT ,DIR_SELECT, FILE_AND_DIR_SELECT are the three selection modes, See [DialogConfigs](https://github.com/angads25/android-filepicker/wiki/dialog-configs) for more info. Set to FILE_SELECT as default value by constructor.<br/><br/>
 
-###**root** 
+### **root** 
 The Parent/Root Directory. List of Files is populated from here. Can be set to any readable directory. '/sdcard' is the default location. **Note**: You cannot go before/above root directory.
 
 Eg. /sdcard 
 
 Eg. /mnt<br/><br/>
 
-###**error_dir** 
+### **error_dir** 
 The Directory is used when Root Directory is not readable or accessible. '/sdcard' is the default location. **Note**: You cannot go before/above root directory.
 
 Eg. /sdcard
 
 Eg. /mnt<br/><br/>
 
-###**offset** 
+### **offset** 
 The Directory can be used as an offset. It is the first directory that is shown in the dialog. Consider making it Root's sub-directory.
 
 Eg. Root: /sdcard
 
 Eg. Offset: /sdcard/Music/Country
 
-###**extensions** 
+### **extensions** 
 An Array of String containing extensions, Files with only that will be shown.
 Others will be ignored. Set to null as a default value by the constructor. 
 
