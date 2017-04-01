@@ -14,6 +14,7 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 |---|
 | [FilePickerDialog](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#filepickerdialog)([Context](https://developer.android.com/reference/android/content/Context.html) context) <br/>Creates dialog window with default DialogProperties. |
 | [FilePickerDialog](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#filepickerdialog-1)([Context](https://developer.android.com/reference/android/content/Context.html) context, [DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties)properties) <br/>Creates a dialog window with custom DialogProperties. |
+| [FilePickerDialog](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#filepickerdialog-2)([Context](https://developer.android.com/reference/android/content/Context.html) context, [DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties, int themeResId) <br/>Creates a dialog window with custom DialogProperties. |
 
 |Inherited Methods||
 |---|---|
@@ -26,6 +27,9 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 |[DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties)|[getProperties](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#getproperties)()<br/>Retrieve the Properties this Dialog is using.|
 |void|[setProperties](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#setproperties)([DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties)<br/>Set properties dialog would be using.|
 |void|[setDialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#setdialogselectionlistener)([DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/DialogSelectionListener) callbacks)<br/>Set a listener to be invoked when SELECT button is pressed.|
+|void|[setPositiveBtnName](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#setpositivebtnname)([CharSequence](https://developer.android.com/reference/java/lang/CharSequence.html) positiveBtnNameStr)<br/>CharSequence to be shown on positive action button.|
+|void|[setNegativeBtnName](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#setnegativebtnname)([CharSequence](https://developer.android.com/reference/java/lang/CharSequence.html) negativeBtnNameStr)<br/>CharSequence to be shown on negative action button.|
+|void|[markFiles](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#markfiles)([List](https://developer.android.com/reference/java/util/List.html)<[String](https://developer.android.com/reference/java/lang/String.html)> paths)<br/>File Paths specified in list are pre marked in the dialog before showing.|
 
 ## Constants
 ### **EXTERNAL_READ_PERMISSION_GRANT** 
@@ -35,7 +39,7 @@ Constant Value: 112
 
 ## Public Constructors
 ### **FilePickerDialog** 
-FilePickerDialog(Context context)
+FilePickerDialog([Context](https://developer.android.com/reference/android/content/Context.html) context)
 
 Creates dialog window with default DialogProperties.
 
@@ -58,6 +62,21 @@ The supplied `properties` is used to define selection modes, types and directori
 |---|---|
 |`context`|`Context`: the context in which the dialog should run|
 |`properties`|`DialogProperties`: the properties dialog would be using|
+
+### **FilePickerDialog** 
+FilePickerDialog([Context](https://developer.android.com/reference/android/content/Context.html) context, [DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties, int themeResId)
+
+Creates a dialog window with custom DialogProperties.
+
+The supplied `context` is used to obtain the window manager, populate dialog list and checking permissions.
+
+The supplied `properties` is used to define selection modes, types and directories.
+
+|Parameters||
+|---|---|
+|`context`|`Context`: the context in which the dialog should run|
+|`properties`|`DialogProperties`: the properties dialog would be using|
+|`themeResId`|`int`: a style resource describing the theme to use for the window, or 0 to use the default dialog theme|
 
 ## Inherited Methods
 ### **show**
