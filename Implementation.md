@@ -66,7 +66,7 @@ Marshmallow and further requests for the permission on runtime. You should overr
         }
 ```
 
-##File Picker Preference
+## File Picker Preference
 
 1. Start by declaring [FilePickerPreference](https://github.com/angads25/android-filepicker/wiki/filepicker-preference) in your settings xml file as:
 
@@ -113,7 +113,7 @@ Marshmallow and further requests for the permission on runtime. You should overr
 
     That's It. You are good to move further.
 
-###Important:
+### Important:
 * `defaultValue`, `error_dir`, `root_dir` and `offset_dir` must have valid directory/file paths.
 * `defaultValue` paths should end with ':'.
 * `defaultValue` can have multiple paths, there should be a ':' between two paths.
@@ -121,7 +121,7 @@ Marshmallow and further requests for the permission on runtime. You should overr
 * `extensions` should end with ':' , also have ':' between two extensions.
 eg. /sdcard:/mnt: 
 
-###Note:
+### Note:
 [FilePickerPreference](https://github.com/angads25/android-filepicker/wiki/filepicker-preference) stores selected directories/files as a `String`. It delimits multiple files/directories using ':' `char`. 
 
 For eg. 
