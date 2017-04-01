@@ -28,13 +28,13 @@ extends [Dialog](https://developer.android.com/reference/android/app/Dialog.html
 |void|[setDialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/FilePicker-Dialog#setdialogselectionlistener)([DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/DialogSelectionListener) callbacks)<br/>Set a listener to be invoked when SELECT button is pressed.|
 
 ## Constants
-###**EXTERNAL_READ_PERMISSION_GRANT** 
+### **EXTERNAL_READ_PERMISSION_GRANT** 
 Use this constant as requestCode for granting external read permission.
 
 Constant Value: 112 
 
 ## Public Constructors
-###**FilePickerDialog** 
+### **FilePickerDialog** 
 FilePickerDialog(Context context)
 
 Creates dialog window with default DialogProperties.
@@ -45,7 +45,7 @@ The supplied `context` is used to obtain the window manager, populate dialog lis
 |---|---|
 |context|Context: the context in which the dialog should run|
 
-###**FilePickerDialog** 
+### **FilePickerDialog** 
 FilePickerDialog([Context](https://developer.android.com/reference/android/content/Context.html) context, [DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties)
 
 Creates a dialog window with custom DialogProperties.
@@ -60,19 +60,19 @@ The supplied `properties` is used to define selection modes, types and directori
 |`properties`|`DialogProperties`: the properties dialog would be using|
 
 ## Inherited Methods
-###**show**
+### **show**
 
 void show ()
 
 Start the dialog and display it on screen. The window is placed in the application layer and opaque. Note that you should not override this method to do initialization when the dialog is shown, instead implement that in [onStart()](https://developer.android.com/reference/android/app/Dialog.html#onStart()).
 
-###**dismiss** 
+### **dismiss** 
 
 void dismiss ()
 
 Dismiss this dialog, removing it from the screen. This method can be invoked safely from any thread. Note that you should not override this method to do cleanup when the dialog is dismissed, instead implement that in [onStop()](https://developer.android.com/reference/android/app/Dialog.html#onStop()).
 
-###**setTitle** 
+### **setTitle** 
 
 void setTitle([CharSequence](https://developer.android.com/reference/java/lang/CharSequence.html) titleStr)
 Set the title text for this dialog's window.
@@ -82,7 +82,7 @@ Set the title text for this dialog's window.
 |`titleStr`|CharSequence: The new text to display in the title.|
 
 ## Public Methods
-###**getProperties** 
+### **getProperties** 
 [DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) getProperties()
 
 Retrieve the Properties this Dialog is using.
@@ -91,7 +91,7 @@ Retrieve the Properties this Dialog is using.
 |---|---|
 |[DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties)|properties dialog is using.|
 
-###**setProperties** 
+### **setProperties** 
 
 void setProperties([DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties) properties)
 
@@ -101,7 +101,7 @@ Set properties dialog would be using.
 |---|---|
 |`properties`|[DialogProperties](https://github.com/Angads25/android-filepicker/wiki/Dialog-Properties): properties dialog will be using.|
 
-###**setDialogSelectionListener** 
+### **setDialogSelectionListener** 
 
 void setDialogSelectionListener([DialogSelectionListener](https://github.com/Angads25/android-filepicker/wiki/DialogSelectionListener) callbacks)
 
