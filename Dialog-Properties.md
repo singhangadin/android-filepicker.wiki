@@ -40,7 +40,7 @@ Is set to SINGLE_MODE as default value by constructor.<br/><br/>
 ### **selection_type** 
 Selection Type defines that whether a File/Directory or both of these has to be selected.
 
-FILE_SELECT ,DIR_SELECT, FILE_AND_DIR_SELECT are the three selection modes, See [DialogConfigs](https://github.com/angads25/android-filepicker/wiki/dialog-configs) for more info. Set to FILE_SELECT as default value by constructor.<br/><br/>
+FILE_SELECT, DIR_SELECT, FILE_AND_DIR_SELECT are the three selection modes, See [DialogConfigs](https://github.com/angads25/android-filepicker/wiki/dialog-configs) for more info. Set to FILE_SELECT as default value by constructor.<br/><br/>
 
 ### **root** 
 The Parent/Root Directory. List of Files is populated from here. Can be set to any readable directory. '/mnt' is the default location. **Note**: You cannot go before/above root directory.
@@ -67,4 +67,9 @@ Eg. Offset: /sdcard/Music/Country
 An Array of String containing extensions, Files with only that will be shown.
 Others will be ignored. Set to null as a default value by the constructor. 
 
-Eg. String ext={"jpg","jpeg","png","gif"};
+Eg. String ext = { 
+        "jpg",
+        "jpeg",
+        "png",
+        "gif"
+    };
