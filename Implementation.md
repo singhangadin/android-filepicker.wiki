@@ -14,7 +14,7 @@
         properties.root = new File(DialogConfigs.DEFAULT_DIR);
         properties.error_dir = new File(DialogConfigs.DEFAULT_DIR);
         properties.offset = new File(DialogConfigs.DEFAULT_DIR);
-        properties.extensions=null;
+        properties.extensions = null;
     ```
     
 3. Next create an instance of [FilePickerDialog](https://github.com/angads25/android-filepicker/wiki/filepicker-dialog), and pass `Context` and [DialogProperties](https://github.com/angads25/android-filepicker/wiki/dialog-properties) references as parameters.
