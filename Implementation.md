@@ -3,16 +3,16 @@
 1. Start by creating an instance of [DialogProperties](https://github.com/angads25/android-filepicker/wiki/dialog-properties). 
 
     ```java
-        DialogProperties properties=new DialogProperties();
+        DialogProperties properties = new DialogProperties();
     ```
 
 2. Assign values to each Dialog Property using [DialogConfigs](https://github.com/angads25/android-filepicker/wiki/dialog-configs) class.
     
     ```java
-        properties.selection_mode=DialogConfigs.SINGLE_MODE;
-        properties.selection_type=DialogConfigs.FILE_SELECT;
-        properties.root=new File(DialogConfigs.DEFAULT_DIR);
-        properties.error_dir=new File(DialogConfigs.DEFAULT_DIR);
+        properties.selection_mode = DialogConfigs.SINGLE_MODE;
+        properties.selection_type = DialogConfigs.FILE_SELECT;
+        properties.root = new File(DialogConfigs.DEFAULT_DIR);
+        properties.error_dir = new File(DialogConfigs.DEFAULT_DIR);
         properties.offset = new File(DialogConfigs.DEFAULT_DIR);
         properties.extensions=null;
     ```
@@ -52,8 +52,8 @@ Marshmallow and further requests for the permission on runtime. You should overr
             switch (requestCode) {
                 case FilePickerDialog.EXTERNAL_READ_PERMISSION_GRANT: {
                     if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
-                        if(dialog!=null)
-                        {   //Show dialog if the read permission has been granted.
+                        if(dialog != null) {   
+                            //Show dialog if the read permission has been granted.
                             dialog.show();
                         }
                     }
@@ -89,9 +89,9 @@ Marshmallow and further requests for the permission on runtime. You should overr
 
     ```java
         @Override
-        public boolean onPreferenceChange(Preference preference, Object o) 
-        {   if(preference.getKey().equals("your_preference_key"))
-            {   ...
+        public boolean onPreferenceChange(Preference preference, Object o) {
+            if(preference.getKey().equals("your_preference_key")) {   
+                ...
             }
             return false;
         }
@@ -100,10 +100,10 @@ Marshmallow and further requests for the permission on runtime. You should overr
 
     ```java
         @Override
-        public boolean onPreferenceChange(Preference preference, Object o) 
-        {   if(preference.getKey().equals("your_preference_key"))
-            {   String value=(String)o;
-                String arr[]=value.split(":");
+        public boolean onPreferenceChange(Preference preference, Object o) {   
+            if(preference.getKey().equals("your_preference_key")) {   
+                String value = (String)o;
+                String arr[] = value.split(":");
                 ...
                 ...
             }
