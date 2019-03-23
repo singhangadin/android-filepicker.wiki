@@ -1,6 +1,8 @@
 ## Styles
 ### Colors
-All elements will be colored according to the application theme. However you can set a custom color for toolbar by defining colorHeader color in your apps colors.xml as `<color name="colorHeader">#222222</color>`
+All elements will be colored according to the application theme. However you can set a custom color for toolbar by defining colorHeader color in your apps colors.xml as 
+
+`<color name="colorHeader">#222222</color>`
 
 ### Icons
 FilePicker library has 3 png images in list.
@@ -24,7 +26,7 @@ FilePickerDialog has two [strings](https://github.com/Angads25/android-filepicke
 
 `<string name="cancel_button_label">Cancel</string>` Label for Negative action in dialog.
 
-####Having same named string resources in app's strings.xml file will override the default one and new ones will be used.
+#### Having same named string resources in app's strings.xml file will override the default one and new ones will be used.
 
 Eg.
 
@@ -41,4 +43,4 @@ Version 1.0.3 added two animations for the list items.
 
 You can simply replace any of these animations by creating an xml file in res/anim directory of application having same name ie. either marked_item_animation.xml or unmarked_item_animation.xml.
 
-####The Android Studio will override default animations with your animations.
+#### The Android Studio will override default animations with your animations.
